@@ -1,0 +1,1 @@
+import React from 'react'; export const Badge: React.FC<React.HTMLAttributes<HTMLSpanElement>> = ({className='', ...props}) => (<span className={`inline-flex items-center rounded-xl border px-2 py-0.5 text-xs bg-gray-50 border-gray-200 ${className}`} {...props} />);
